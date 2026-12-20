@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mashfi Rahman | Data Scientist &amp; Full-Stack Developer</title>
+  <meta name="description" content="Mashfi Rahman (Mashfi.Tech), Aspiring Data Scientist &amp; Data Analyst, Full-Stack Developer, and CSE student at AIUB based in Dhaka, Bangladesh." />
+  <meta name="theme-color" content="#090d16" />
+  <link rel="canonical" href="https://mashfi19.github.io/Portfolio/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mashfi Rahman | Data Scientist &amp; Full-Stack Developer" />
+  <meta property="og:description" content="Aspiring Data Scientist &amp; Data Analyst and Full-Stack Developer studying CSE at AIUB." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mashfi19.github.io/Portfolio/" />
+
+  <!-- Inline SVG Favicon (0 extra requests) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d16'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='30' fill='%2338bdf8'%3EM.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts: Preconnect + trimmed weights for fast load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://api.github.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Mashfi.Tech Home">
+        <picture class="nav-avatar-wrap">
+          <source srcset="avatar.webp" type="image/webp" />
+          <img src="avatar.jpg" alt="Mashfi Rahman" class="nav-avatar" width="30" height="30" fetchpriority="high" decoding="async" />
+        </picture>
+        <span><span class="logo-accent">M</span>ashfi<span class="logo-dot">.</span>Tech</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#github" class="nav-link">GitHub</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <a href="Mashfi_Rahman_CV.pdf" download="Mashfi_Rahman_CV.pdf" class="btn btn-primary btn-sm" id="downloadCvBtn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Download CV</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to opportunities</span>
+          </div>
+
+          <h1 class="hero-name">
+            Mashfi <span class="text-gradient">Rahman</span>
+          </h1>
+
+          <p class="hero-role">
+            <span>Data Scientist &amp; Data Analyst · Full-Stack Developer</span>
+            <span class="role-sep" aria-hidden="true">·</span>
+            <span class="role-focus" id="roleDynamic">Python, R &amp; SQL</span>
+          </p>
+
+          <p class="hero-summary">
+            CSE undergraduate at AIUB focused on Data Science and Analytics with Python, R, and SQL, alongside Full-Stack web and desktop development.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://github.com/Mashfi19" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" title="GitHub">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mashfi-rahman/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/mashfirahman.amio" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook" title="Facebook">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/></svg>
+            </a>
+            <a href="mailto:mashfiamio@gmail.com" class="social-link" aria-label="Email Mashfi Rahman" title="Email">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="code-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">mashfi.profile.ts</span>
+            </div>
+            <pre class="code-body"><code><span class="tk-kw">const</span> <span class="tk-id">profile</span> <span class="tk-op">=</span> {
+  <span class="tk-prop">name</span>: <span class="tk-str">"Mashfi Rahman"</span>,
+  <span class="tk-prop">primaryRole</span>: <span class="tk-str">"Data Scientist &amp; Analyst"</span>,
+  <span class="tk-prop">secondaryRole</span>: <span class="tk-str">"Full-Stack Developer"</span>,
+  <span class="tk-prop">education</span>: <span class="tk-str">"B.Sc. in CSE, AIUB"</span>,
+  <span class="tk-prop">location</span>: <span class="tk-str">"Dhaka, Bangladesh"</span>,
+  <span class="tk-prop">coreStack</span>: [
+    <span class="tk-str">"Python"</span>, <span class="tk-str">"R"</span>, <span class="tk-str">"SQL"</span>, <span class="tk-str">"Next.js"</span>,
+    <span class="tk-str">"TypeScript"</span>, <span class="tk-str">"PHP"</span>, <span class="tk-str">"MySQL"</span>, <span class="tk-str">"C#"</span>
+  ],
+  <span class="tk-prop">openToWork</span>: <span class="tk-bool">true</span>
+};</code></pre>
+            <div class="code-card-footer">
+              <div class="ccf-metric"><strong>14</strong><span>Public Repos</span></div>
+              <div class="ccf-metric"><strong>4</strong><span>Live Web Apps</span></div>
+              <div class="ccf-metric"><strong>8</strong><span>Software Projects</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">ABOUT</span>
+          <h2 class="section-title">Background &amp; Engineering Focus</h2>
+          <p class="section-sub">CSE undergraduate at AIUB working across Data Science, Data Analytics, and Full-Stack Development.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media">
+            <div class="portrait-frame">
+              <picture>
+                <source srcset="profile.webp" type="image/webp" />
+                <img src="profile.jpg" alt="Mashfi Rahman" class="portrait-img" width="720" height="900" loading="lazy" decoding="async" />
+              </picture>
+            </div>
+            <div class="about-badges">
+              <span class="meta-pill">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Dhaka, Bangladesh
+              </span>
+              <span class="meta-pill">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                B.Sc. in CSE, AIUB
+              </span>
+              <span class="meta-pill">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                Data Scientist · Full-Stack Dev
+              </span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <div class="about-prose">
+              <p>
+                Hi, I'm <strong>Mashfi Rahman</strong>, a Computer Science &amp; Engineering student at <strong>American International University Bangladesh (AIUB)</strong> in Dhaka. I'm focusing on <strong>Data Science and Data Analytics</strong>, and I also work as a <strong>Full-Stack Developer</strong>.
+              </p>
+              <p>
+                With Python, R, SQL, and Power BI, I work with datasets and relational databases in MySQL and SQL Server to spot patterns and turn numbers into useful insights.
+              </p>
+              <p>
+                On the software side, I build web apps using Next.js, React, TypeScript, Tailwind CSS, PHP, Node.js, and Express, along with desktop tools in C# (.NET Windows Forms) and C++ projects in computer graphics and compiler design.
+              </p>
+            </div>
+
+            <div class="timeline">
+              <h3 class="timeline-heading">Career Timeline</h3>
+              <ol class="timeline-list">
+                <li class="timeline-item">
+                  <span class="tl-year">2022</span>
+                  <div class="tl-body">
+                    <strong>Started Programming</strong>
+                    <p>Discovered software development with HTML, CSS, and Python fundamentals.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="tl-year">2023</span>
+                  <div class="tl-body">
+                    <strong>First Production Web Apps</strong>
+                    <p>Built interactive web applications and deepened core JavaScript fluency.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="tl-year">2024</span>
+                  <div class="tl-body">
+                    <strong>Modern Frontend Engineering</strong>
+                    <p>Adopted React, Next.js, Tailwind CSS, and component-driven UI/UX design.</p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <span class="tl-year">2025</span>
+                  <div class="tl-body">
+                    <strong>Full-Stack Systems</strong>
+                    <p>Built end-to-end platforms using Node.js, Express, and MySQL.</p>
+                  </div>
+                </li>
+                <li class="timeline-item is-current">
+                  <span class="tl-year">2026</span>
+                  <div class="tl-body">
+                    <strong>AI &amp; Architecture Focus</strong>
+                    <p>Integrating AI workflows, refining system design, and contributing to open source.</p>
+                  </div>
+                </li>
+                <li class="timeline-item is-future">
+                  <span class="tl-year">Next</span>
+                  <div class="tl-body">
+                    <strong>Software Architect</strong>
+                    <p>Leading engineering teams and architecting high-scale distributed products.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <div class="hb-num" data-counter="14" data-suffix="">14</div>
+                <div class="hb-label">GitHub Repositories</div>
+              </div>
+              <div class="highlight-box">
+                <div class="hb-num" data-counter="4" data-suffix="">4</div>
+                <div class="hb-label">Live Web Apps</div>
+              </div>
+              <div class="highlight-box">
+                <div class="hb-num" data-counter="8" data-suffix="">8</div>
+                <div class="hb-label">Software Projects</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-sub">Core languages, frameworks, databases, and engineering tools across web, desktop, and data workflows.</p>
+        </div>
+
+        <div class="skills-toolbar">
+          <div class="filter-bar filter-segmented" role="tablist" aria-label="Skill categories">
+            <button class="filter-chip active" type="button" data-skill-filter="all" role="tab" aria-selected="true">All <span class="chip-count">22</span></button>
+            <button class="filter-chip" type="button" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            <button class="filter-chip" type="button" data-skill-filter="backend" role="tab" aria-selected="false">Backend &amp; Desktop</button>
+            <button class="filter-chip" type="button" data-skill-filter="languages" role="tab" aria-selected="false">Languages</button>
+            <button class="filter-chip" type="button" data-skill-filter="database" role="tab" aria-selected="false">Database</button>
+            <button class="filter-chip" type="button" data-skill-filter="tools" role="tab" aria-selected="false">Tools</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- HTML5 -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#e34f26">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/>
+                <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/>
+                <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/>
+                <path fill="#FFF" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">HTML5</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">Semantic markup &amp; accessible structure</p>
+            </div>
+          </div>
+
+          <!-- CSS3 -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#1572b6">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/>
+                <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/>
+                <path fill="#FFF" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"/>
+                <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"/>
+                <path fill="#FFF" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/>
+                <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">CSS3</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">Responsive layouts, Grid &amp; Flexbox</p>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#eab308">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <rect width="128" height="128" rx="16" fill="#F7DF1E"/>
+                <path fill="#111827" d="M34.8 106.9l9.8-5.9c1.9 3.4 3.6 6.2 7.7 6.2 3.9 0 6.4-1.5 6.4-7.5V58.9h12v40.9c0 12.4-7.3 18-17.9 18-9.6 0-15.2-5-18-10.9zm43.2-1.3l9.8-5.7c2.6 4.2 5.9 7.3 11.9 7.3 5 0 8.2-2.5 8.2-5.9 0-4.1-3.3-5.6-8.8-8l-3-1.3c-8.7-3.7-14.5-8.4-14.5-18.2 0-9.1 6.9-16 17.7-16 7.7 0 13.2 2.7 17.2 9.7l-9.4 6c-2.1-3.7-4.3-5.2-7.8-5.2-3.5 0-5.8 2.2-5.8 5.2 0 3.6 2.2 5.1 7.4 7.3l3 1.3c10.2 4.4 16 8.9 16 18.9 0 10.9-8.5 16.8-20 16.8-11.2 0-18.4-5.4-21.9-12.2z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">JavaScript</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">ES6+, DOM &amp; async web APIs</p>
+            </div>
+          </div>
+
+          <!-- TypeScript -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#3178c6">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <rect width="128" height="128" rx="16" fill="#3178C6"/>
+                <path fill="#FFF" d="M74.4 68.4H58.6v45.1H46.5V68.4H30.8V58.1h43.6v10.3zm4.8 43.2V98.9c3.4 2.1 8.4 3.9 13.2 3.9 6.6 0 10.1-2.8 10.1-6.9 0-3.8-2.9-5.9-9.8-8.7-9.6-3.7-14.4-8.4-14.4-16.4 0-9.6 7.6-16.4 19.6-16.4 5.7 0 10.4 1.2 13.6 2.8v11.7c-3.1-1.7-7.1-3-11.6-3-5.6 0-8.9 2.6-8.9 6.2 0 3.7 2.8 5.4 9.7 8.2 9.8 3.8 14.5 8.5 14.5 16.9 0 10.4-7.9 17.2-20.9 17.2-6 0-11.8-1.4-15.1-2.8z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">TypeScript</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">Type-safe components &amp; interfaces</p>
+            </div>
+          </div>
+
+          <!-- React.js -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#0891b2">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <circle cx="64" cy="64" r="11.4" fill="#06B6D4"/>
+                <g fill="none" stroke="#06B6D4" stroke-width="5.6">
+                  <ellipse cx="64" cy="64" rx="54" ry="20.6"/>
+                  <ellipse cx="64" cy="64" rx="54" ry="20.6" transform="rotate(60 64 64)"/>
+                  <ellipse cx="64" cy="64" rx="54" ry="20.6" transform="rotate(120 64 64)"/>
+                </g>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">React.js</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">Component architecture &amp; hooks</p>
+            </div>
+          </div>
+
+          <!-- Next.js -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#64748b">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg brand-mono">
+                <circle cx="64" cy="64" r="58" fill="currentColor"/>
+                <path fill="var(--surface)" d="M98.5 104.7L49.1 40H39v48h8.1V50.4l44.7 59.1c2.4-1.4 4.6-3 6.7-4.8zM80 40h8v40h-8z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Next.js</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">App Router, SSR &amp; modern routing</p>
+            </div>
+          </div>
+
+          <!-- Tailwind CSS -->
+          <div class="skill-card" data-skill-cat="frontend" style="--brand:#06b6d4">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#06B6D4" d="M64 26c-17.1 0-27.7 8.5-32 25.6 6.4-8.5 13.9-11.7 22.4-9.6 4.9 1.2 8.4 4.7 12.2 8.6 6.3 6.4 13.6 13.8 29.4 13.8 17.1 0 27.7-8.5 32-25.6-6.4 8.5-13.9 11.7-22.4 9.6-4.9-1.2-8.4-4.7-12.2-8.6C87.1 33.4 79.8 26 64 26zM32 64.4C14.9 64.4 4.3 72.9 0 90c6.4-8.5 13.9-11.7 22.4-9.6 4.9 1.2 8.4 4.7 12.2 8.6 6.3 6.4 13.6 13.8 29.4 13.8 17.1 0 27.7-8.5 32-25.6-6.4 8.5-13.9 11.7-22.4 9.6-4.9-1.2-8.4-4.7-12.2-8.6-6.3-6.4-13.6-13.8-29.4-13.8z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Tailwind CSS</h3>
+                <span class="skill-tag">Frontend</span>
+              </div>
+              <p class="skill-meta">Utility-first responsive UI systems</p>
+            </div>
+          </div>
+
+          <!-- PHP -->
+          <div class="skill-card" data-skill-cat="backend" style="--brand:#777bb4">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <ellipse cx="64" cy="64" rx="60" ry="34" fill="#777BB3"/>
+                <path fill="#FFF" d="M27.6 78.6l4.7-24.1h10.8c5.3 0 8.5 2.7 7.6 7.8-.9 5.3-5.2 8.4-11 8.4h-5.3l-1.5 7.9h-5.3zm7.8-12.4h4.1c3.1 0 5-1.4 5.5-4 .5-2.3-.9-3.4-4-3.4h-4.1l-1.5 7.4zm19 12.4l6.2-31.9h5.3l-1.7 8.8h5.2c5.4 0 7.9 2.7 6.9 7.8l-3 15.3h-5.4l2.8-14.2c.6-2.8-.2-4.2-3.2-4.2h-4.4l-3.4 18.4h-5.3zm26.1 0l4.7-24.1H96c5.3 0 8.5 2.7 7.6 7.8-.9 5.3-5.2 8.4-11 8.4h-5.3l-1.5 7.9h-5.3zm7.8-12.4h4.1c3.1 0 5-1.4 5.5-4 .5-2.3-.9-3.4-4-3.4h-4.1l-1.5 7.4z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">PHP</h3>
+                <span class="skill-tag">Backend</span>
+              </div>
+              <p class="skill-meta">Server-side logic &amp; web backends</p>
+            </div>
+          </div>
+
+          <!-- Node.js -->
+          <div class="skill-card" data-skill-cat="backend" style="--brand:#5fa04e">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#5FA04E" d="M64 6L14 34.8v57.6L64 121l50-28.6V34.8L64 6z"/>
+                <path fill="#FFF" d="M64 96.3c-2.1 0-4.1-.5-5.9-1.5l-12.7-7.4c-1.9-1.1-1-1.5-.4-1.7 2.5-.9 3-1.1 5.7-2.6.3-.2.7-.1.9.1l9.7 5.8c.4.2.9.2 1.2 0l38-21.9c.4-.2.6-.6.6-1V42.2c0-.4-.2-.8-.6-1.1l-38-21.9c-.4-.2-.8-.2-1.2 0l-38 21.9c-.4.2-.6.6-.6 1.1v43.8c0 .4.2.8.6 1l10.4 6c5.6 2.8 9.1-.5 9.1-3.8V45.9c0-.6.5-1.1 1.1-1.1h4.9c.6 0 1.1.5 1.1 1.1v43.3c0 7.5-4.1 11.9-11.2 11.9-2.2 0-3.9 0-8.8-2.4l-9.9-5.7c-3.7-2.1-6-6.1-6-10.4V42.2c0-4.3 2.3-8.3 6-10.4l38-21.9c3.6-2 8.2-2 11.8 0l38 21.9c3.7 2.1 6 6.1 6 10.4v43.8c0 4.3-2.3 8.3-6 10.4l-38 21.9c-1.9 1-3.9 1.5-6 1.5z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Node.js</h3>
+                <span class="skill-tag">Backend</span>
+              </div>
+              <p class="skill-meta">Runtime &amp; backend services</p>
+            </div>
+          </div>
+
+          <!-- Express.js -->
+          <div class="skill-card" data-skill-cat="backend" style="--brand:#64748b">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg brand-mono">
+                <rect x="6" y="24" width="116" height="80" rx="16" fill="none" stroke="currentColor" stroke-width="8"/>
+                <path fill="currentColor" d="M56.4 83.2c-6.8 0-11.9-5.1-11.9-12.9v-1.2h23.4v-2c0-7.7-4.8-13-11.8-13-7.3 0-12.5 5.6-12.5 13.7v1.8c0 8.2 5.1 13.6 12.8 13.6 5.6 0 9.8-2.6 11.4-6.9l-4.2-1.8c-1.1 2.7-3.6 4.4-7.2 4.4zm-.3-24.8c4.2 0 6.9 2.8 7.1 7.2H49.1c.4-4.5 3.1-7.2 7-7.2zm19.7 24.4l9.1-13.9-8.7-13.5h5.8l5.8 9.6 5.9-9.6h5.6l-8.6 13.4 9.1 14h-5.8l-6.3-10.2-6.3 10.2h-5.6z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Express.js</h3>
+                <span class="skill-tag">Backend</span>
+              </div>
+              <p class="skill-meta">REST APIs &amp; middleware routing</p>
+            </div>
+          </div>
+
+          <!-- .NET Windows Forms -->
+          <div class="skill-card" data-skill-cat="backend" style="--brand:#512bd4">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <rect width="128" height="128" rx="22" fill="#512BD4"/>
+                <circle cx="28" cy="82" r="6" fill="#FFF"/>
+                <path fill="#FFF" d="M40 88V44h8.4l19.4 30.2V44h7.8v44h-8.1L47.8 57.2V88H40zm44 0V44h27v7.1H92.2v11.1h17.1v7H92.2v11.7h19.3V88H84z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">.NET Windows Forms</h3>
+                <span class="skill-tag">Desktop</span>
+              </div>
+              <p class="skill-meta">Desktop UI &amp; enterprise workflows</p>
+            </div>
+          </div>
+
+          <!-- Python -->
+          <div class="skill-card" data-skill-cat="languages" style="--brand:#3776ab">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#3776AB" d="M63.4 9.6c-27.7 0-26 12-26 12v12.4h26.5v3.7H27s-17.8-2-17.8 26.2 15.5 27.2 15.5 27.2h9.3V78s-.5-15.5 15.3-15.5h26.3s14.8.2 14.8-14.3V24.1s2.2-14.5-27-14.5zM48.7 18a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/>
+                <path fill="#FFD43B" d="M64.6 118.4c27.7 0 26-12 26-12V94H64.1v-3.7H101s17.8 2 17.8-26.2-15.5-27.2-15.5-27.2H94V50s.5 15.5-15.3 15.5H52.4s-14.8-.2-14.8 14.3v24.1s-2.2 14.5 27 14.5zM79.3 110a4.8 4.8 0 1 1 0-9.6 4.8 4.8 0 0 1 0 9.6z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Python</h3>
+                <span class="skill-tag">Language</span>
+              </div>
+              <p class="skill-meta">Scripting, automation &amp; data analysis</p>
+            </div>
+          </div>
+
+          <!-- R -->
+          <div class="skill-card" data-skill-cat="languages" style="--brand:#276dc3">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <ellipse cx="64" cy="64" rx="56" ry="42" fill="#CBCDD2"/>
+                <ellipse cx="70" cy="67" rx="38" ry="27" fill="var(--surface)"/>
+                <path fill="#276DC3" d="M58 46h24c14.4 0 24 6.6 24 19 0 9.4-5.7 15.4-14.5 17.7l15.7 23.3H90.6L76.9 84.5H71V106H58V46zm13 11v17h9.8c7.4 0 11.7-3.1 11.7-8.5S88.2 57 80.8 57H71z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">R</h3>
+                <span class="skill-tag">Language</span>
+              </div>
+              <p class="skill-meta">Statistical computing &amp; data analysis</p>
+            </div>
+          </div>
+
+          <!-- C++ -->
+          <div class="skill-card" data-skill-cat="languages" style="--brand:#00599c">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#00599C" d="M64 6L13 35.4v57.2L64 122l51-29.4V35.4L64 6z"/>
+                <path fill="#004482" d="M64 122l51-29.4V35.4L64 64v58z"/>
+                <path fill="#659AD2" d="M13 92.6L64 64 13 35.4v57.2z"/>
+                <path fill="#FFF" d="M51 82.5c-11.2 0-19.5-7.9-19.5-18.5S39.8 45.5 51 45.5c6.9 0 13 3.4 16.4 9l-8.4 4.8c-1.7-2.8-4.7-4.4-8-4.4-5.7 0-9.6 3.9-9.6 9.1s3.9 9.1 9.6 9.1c3.4 0 6.3-1.6 8-4.4l8.4 4.8c-3.4 5.6-9.5 9-16.4 9zm27.4-16.2h-5.6v5.6h-4.4v-5.6h-5.6v-4.4h5.6v-5.6h4.4v5.6h5.6v4.4zm19.6 0h-5.6v5.6H88v-5.6h-5.6v-4.4H88v-5.6h4.4v5.6H98v4.4z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">C++</h3>
+                <span class="skill-tag">Language</span>
+              </div>
+              <p class="skill-meta">Systems, algorithms &amp; 2D graphics</p>
+            </div>
+          </div>
+
+          <!-- C# -->
+          <div class="skill-card" data-skill-cat="languages" style="--brand:#68217a">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#68217A" d="M64 6L13 35.4v57.2L64 122l51-29.4V35.4L64 6z"/>
+                <path fill="#9B4F96" d="M13 35.4L64 64 115 35.4 64 6 13 35.4z"/>
+                <path fill="#FFF" d="M52.5 82.5c-11.2 0-19.5-7.9-19.5-18.5s8.3-18.5 19.5-18.5c6.9 0 13 3.4 16.4 9l-8.4 4.8c-1.7-2.8-4.7-4.4-8-4.4-5.7 0-9.6 3.9-9.6 9.1s3.9 9.1 9.6 9.1c3.4 0 6.3-1.6 8-4.4l8.4 4.8c-3.4 5.6-9.5 9-16.4 9zM89 58.6h4.6l-.8 4.4H97v3.6h-4.8l-.8 4.4h4.4v3.6h-5l-.9 5h-3.8l.9-5h-4.4l-.9 5h-3.8l.9-5H74V71h5.3l.8-4.4h-4.8V63h5.4l.9-5h3.8l-.9 5H89l.9-5H93l-.9 5zm-3.8 8h-4.4l-.8 4.4h4.4l.8-4.4z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">C#</h3>
+                <span class="skill-tag">Language</span>
+              </div>
+              <p class="skill-meta">Object-oriented desktop systems</p>
+            </div>
+          </div>
+
+          <!-- MySQL -->
+          <div class="skill-card" data-skill-cat="database" style="--brand:#00758f">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <ellipse cx="64" cy="30" rx="44" ry="16" fill="#00758F"/>
+                <path fill="#00758F" d="M20 34v24c0 8.8 19.7 16 44 16s44-7.2 44-16V34c-9 6.6-25.3 10.6-44 10.6S29 40.6 20 34z"/>
+                <path fill="#F29111" d="M20 64v24c0 8.8 19.7 16 44 16s44-7.2 44-16V64c-9 6.6-25.3 10.6-44 10.6S29 70.6 20 64z"/>
+                <path fill="#00758F" d="M20 94v8c0 8.8 19.7 16 44 16s44-7.2 44-16v-8c-9 6.6-25.3 10.6-44 10.6S29 100.6 20 94z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">MySQL</h3>
+                <span class="skill-tag">Database</span>
+              </div>
+              <p class="skill-meta">Relational schemas &amp; SQL queries</p>
+            </div>
+          </div>
+
+          <!-- SQL Server -->
+          <div class="skill-card" data-skill-cat="database" style="--brand:#cc2927">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <ellipse cx="64" cy="28" rx="44" ry="15" fill="#CC2927"/>
+                <path fill="#CC2927" d="M20 33v26c0 8.3 19.7 15 44 15s44-6.7 44-15V33c-9.1 6.3-25.4 10-44 10S29.1 39.3 20 33z"/>
+                <path fill="#A51F1D" d="M20 65v33c0 8.3 19.7 15 44 15s44-6.7 44-15V65c-9.1 6.3-25.4 10-44 10S29.1 71.3 20 65z"/>
+                <path fill="#FFF" d="M44 90c0 3.2 2.4 5.2 6.8 6.4l3.5.9c2.7.7 3.8 1.4 3.8 2.6 0 1.4-1.4 2.2-3.8 2.2-2.9 0-4.9-1-6.5-2.6l-3.8 3.6c2.2 2.4 5.8 3.8 10.2 3.8 6.4 0 10.4-3.1 10.4-7.6 0-3.6-2.2-5.7-7-7l-3.4-.9c-2.6-.7-3.6-1.3-3.6-2.4 0-1.2 1.2-2 3.3-2 2.4 0 4.3.7 5.8 2l3.6-3.4c-2-2.1-5.1-3.3-9.3-3.3-5.9 0-10 3-10 7.7zm26 16.4h16.4v-5H76.2V82.3H70v24.1z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">SQL Server</h3>
+                <span class="skill-tag">Database</span>
+              </div>
+              <p class="skill-meta">Enterprise data &amp; ADO.NET integration</p>
+            </div>
+          </div>
+
+          <!-- Git / GitHub -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#f05032">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#F05032" d="M124.7 58.3L69.7 3.3c-3.1-3.1-8.2-3.1-11.3 0L47 14.7l14.4 14.4c3.4-1.1 7.2-.4 9.9 2.3 2.7 2.7 3.5 6.6 2.3 10l13.9 13.9c3.4-1.2 7.3-.4 10 2.3 3.7 3.7 3.7 9.8 0 13.5-3.7 3.7-9.8 3.7-13.5 0-2.8-2.8-3.5-7-2.1-10.5L68.9 47.6v34.1c.9.5 1.8 1.1 2.6 1.9 3.7 3.7 3.7 9.8 0 13.5-3.7 3.7-9.8 3.7-13.5 0-3.7-3.7-3.7-9.8 0-13.5.9-.9 2-1.6 3.1-2.1V47.1c-1.1-.5-2.2-1.2-3.1-2.1-2.9-2.9-3.6-7.1-2.1-10.6L41.7 20.1 3.3 58.4c-3.1 3.1-3.1 8.2 0 11.3l55 55c3.1 3.1 8.2 3.1 11.3 0l55.1-55.1c3.1-3.1 3.1-8.2 0-11.3z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Git / GitHub</h3>
+                <span class="skill-tag">Tool</span>
+              </div>
+              <p class="skill-meta">Version control &amp; collaboration</p>
+            </div>
+          </div>
+
+          <!-- Visual Studio -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#854cc7">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#5C2D91" d="M95.5 10.2L47.3 54.4 20.5 34.1 10 39.4v49.2l10.5 5.3 26.8-20.3 48.2 44.2L118 108V20L95.5 10.2z"/>
+                <path fill="#8661C5" d="M95.5 10.2L47.3 54.4 95.5 91.6V10.2z"/>
+                <path fill="#A682FF" d="M95.5 36.4L58 64l37.5 27.6V36.4z"/>
+                <path fill="#6934A8" d="M20.5 34.1L47.3 54.4 20.5 73.9V34.1z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Visual Studio</h3>
+                <span class="skill-tag">Tool</span>
+              </div>
+              <p class="skill-meta">.NET, C# &amp; C++ IDE workflows</p>
+            </div>
+          </div>
+
+          <!-- RStudio -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#4d8cc8">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <circle cx="64" cy="64" r="58" fill="#75AADB"/>
+                <path fill="#FFF" d="M44.5 93V35h24.7c13.3 0 21.8 6.8 21.8 18.2 0 8.9-5.3 15.1-13.5 17.3L93.8 93H79.6L65.4 71.9H56.9V93H44.5zm12.4-31.2h11.1c6.6 0 10.6-3.1 10.6-8.4s-4-8.3-10.6-8.3H56.9v16.7z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">RStudio</h3>
+                <span class="skill-tag">Tool</span>
+              </div>
+              <p class="skill-meta">R scripting, plots &amp; statistical IDE</p>
+            </div>
+          </div>
+
+          <!-- Microsoft Power BI -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#f2c811">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <rect x="72" y="14" width="32" height="100" rx="7" fill="#D49408"/>
+                <rect x="48" y="40" width="32" height="74" rx="7" fill="#F2C811"/>
+                <rect x="24" y="66" width="32" height="48" rx="7" fill="#FBE870"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Microsoft Power BI</h3>
+                <span class="skill-tag">Tool</span>
+              </div>
+              <p class="skill-meta">Data visualization, DAX &amp; dashboards</p>
+            </div>
+          </div>
+
+          <!-- Figma -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#a259ff">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <path fill="#0ACF83" d="M45.5 122c10.2 0 18.5-8.3 18.5-18.5V85H45.5C35.3 85 27 93.3 27 103.5S35.3 122 45.5 122z"/>
+                <path fill="#A259FF" d="M27 66.5C27 56.3 35.3 48 45.5 48H64v37H45.5C35.3 85 27 76.7 27 66.5z"/>
+                <path fill="#F24E1E" d="M27 29.5C27 19.3 35.3 11 45.5 11H64v37H45.5C35.3 48 27 39.7 27 29.5z"/>
+                <path fill="#FF7262" d="M64 11h18.5C92.7 11 101 19.3 101 29.5S92.7 48 82.5 48H64V11z"/>
+                <path fill="#1ABCFE" d="M101 66.5c0 10.2-8.3 18.5-18.5 18.5S64 76.7 64 66.5 72.3 48 82.5 48 101 56.3 101 66.5z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">Figma</h3>
+                <span class="skill-tag">Tool</span>
+              </div>
+              <p class="skill-meta">UI wireframing &amp; design systems</p>
+            </div>
+          </div>
+
+          <!-- OpenGL / GLUT -->
+          <div class="skill-card" data-skill-cat="tools" style="--brand:#0284c7">
+            <div class="skill-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 128 128" class="brand-svg">
+                <ellipse cx="64" cy="64" rx="56" ry="38" fill="#0F4C81"/>
+                <ellipse cx="64" cy="64" rx="46" ry="29" fill="none" stroke="#38BDF8" stroke-width="5"/>
+                <path fill="#FFF" d="M36.5 76.5c-8.2 0-14-5.4-14-12.5s5.8-12.5 14-12.5 14 5.4 14 12.5-5.8 12.5-14 12.5zm0-19.6c-4.7 0-7.9 3-7.9 7.1s3.2 7.1 7.9 7.1 7.9-3 7.9-7.1-3.2-7.1-7.9-7.1zm33.2 19.6c-7.8 0-13.2-5.4-13.2-12.5s5.5-12.5 13.5-12.5c5.2 0 9.6 2.3 11.7 6l-5.3 2.9c-1.2-2.1-3.5-3.4-6.4-3.4-4.6 0-7.6 3-7.6 7s3 7.1 7.5 7.1c3.5 0 6-1.6 6.7-4.2H69v-4.8h13.7v2.7c0 7.1-5 11.7-13 11.7zm18.8-.4V51.9h6v18.8h12.2v5.4H88.5z"/>
+              </svg>
+            </div>
+            <div class="skill-info">
+              <div class="skill-head">
+                <h3 class="skill-name">OpenGL / GLUT</h3>
+                <span class="skill-tag">Graphics</span>
+              </div>
+              <p class="skill-meta">2D rendering &amp; interactive scenes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB ACTIVITY -->
+    <section id="github" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">OPEN SOURCE &amp; CODE</span>
+          <h2 class="section-title">GitHub Activity</h2>
+          <p class="section-sub">Live profile metrics and recent repositories from <span class="mono">@Mashfi19</span></p>
+        </div>
+
+        <div class="github-layout">
+          <div class="gh-profile-card">
+            <div class="gh-profile-left">
+              <img id="ghAvatar" src="https://github.com/Mashfi19.png?size=160" alt="Mashfi Rahman GitHub Avatar" class="gh-avatar" width="72" height="72" loading="lazy" decoding="async" />
+              <div>
+                <h3 class="gh-name" id="ghName">Mashfi Rahman</h3>
+                <p class="gh-handle">@Mashfi19</p>
+                <p class="gh-bio" id="ghBio">BSc in CSE || AIUB</p>
+              </div>
+            </div>
+            <a href="https://github.com/Mashfi19" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              <span>Visit GitHub</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="gh-stats-grid">
+            <div class="gh-stat-card">
+              <span class="gh-stat-label">Repositories</span>
+              <strong class="gh-stat-num" id="ghRepos">14</strong>
+            </div>
+            <div class="gh-stat-card">
+              <span class="gh-stat-label">Followers</span>
+              <strong class="gh-stat-num" id="ghFollowers">7</strong>
+            </div>
+            <div class="gh-stat-card">
+              <span class="gh-stat-label">Following</span>
+              <strong class="gh-stat-num" id="ghFollowing">6</strong>
+            </div>
+            <div class="gh-stat-card">
+              <span class="gh-stat-label">Total Stars</span>
+              <strong class="gh-stat-num" id="ghStars">-</strong>
+            </div>
+          </div>
+
+          <div class="gh-subblock">
+            <h3 class="gh-subhead">Recent Repositories</h3>
+            <div class="gh-repos-grid" id="githubRepos">
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+              <div class="skeleton-card"></div>
+            </div>
+          </div>
+
+          <div class="gh-subblock">
+            <h3 class="gh-subhead">Language Distribution</h3>
+            <div class="gh-langs-list" id="githubLanguages">
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CAPABILITIES</span>
+          <h2 class="section-title">What I Build</h2>
+          <p class="section-sub">Capabilities across data analytics, full-stack web engineering, databases, and desktop software.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Data Science &amp; Analytics</h3>
+            <p>Exploratory data analysis, structured dataset workflows, and interactive dashboards built with Python, R, and Power BI.</p>
+            <div class="tag-row"><span>Python</span><span>R</span><span>Power BI</span></div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Modern Web &amp; UI Systems</h3>
+            <p>Responsive web platforms and Figma-prototyped interfaces engineered with Next.js, React, TypeScript, and Tailwind CSS.</p>
+            <div class="tag-row"><span>Next.js</span><span>React</span><span>Figma</span></div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+            </div>
+            <h3>Full-Stack Backend &amp; APIs</h3>
+            <p>Server-side applications with PHP, Node.js, and Express featuring authentication, role dashboards, and REST endpoints.</p>
+            <div class="tag-row"><span>PHP</span><span>Node.js</span><span>Express.js</span></div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>C# Desktop Applications</h3>
+            <p>Role-based Windows Forms applications with .NET Framework, ADO.NET, and MetroModernUI.</p>
+            <div class="tag-row"><span>C#</span><span>.NET</span><span>WinForms</span></div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            </div>
+            <h3>Relational Database Design</h3>
+            <p>Structured database schemas, booking and payment tracking, and query integration in MySQL and SQL Server.</p>
+            <div class="tag-row"><span>MySQL</span><span>SQL Server</span><span>ADO.NET</span></div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            </div>
+            <h3>C++ Graphics &amp; CS Systems</h3>
+            <p>2D interactive graphics using OpenGL/GLUT alongside C++ implementations of compilers and data structures.</p>
+            <div class="tag-row"><span>C++</span><span>OpenGL</span><span>GLUT</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">VERIFIED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-sub">Real projects from <span class="mono">github.com/Mashfi19</span> with source repositories and live deployments.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Project categories">
+          <button class="filter-chip active" type="button" data-project-filter="all" role="tab" aria-selected="true">All (8)</button>
+          <button class="filter-chip" type="button" data-project-filter="web" role="tab" aria-selected="false">Web Apps (5)</button>
+          <button class="filter-chip" type="button" data-project-filter="desktop" role="tab" aria-selected="false">Desktop Apps (2)</button>
+          <button class="filter-chip" type="button" data-project-filter="systems" role="tab" aria-selected="false">C++ Graphics (1)</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-cat="web">
+            <div class="project-thumb">
+              <img src="assets/projects/schedulecraft.webp" alt="ScheduleCraft AI interface preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <div class="project-cats"><span>Web App</span><span>AI</span></div>
+            </div>
+            <h3 class="project-title">ScheduleCraft AI</h3>
+            <p class="project-desc">AI-powered academic scheduling platform helping university students generate conflict-free, printable weekly class timetables.</p>
+            <div class="tag-row"><span>Next.js</span><span>TypeScript</span><span>Express.js</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="0">View Details</button>
+              <a href="https://schedulecraft-ai.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="ScheduleCraft AI Live Demo" title="Live Demo">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/Mashfi19/ScheduleCraft-AI" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="ScheduleCraft AI on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-thumb">
+              <img src="assets/projects/opportunityhub.webp" alt="OpportunityHub interface preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <div class="project-cats"><span>Web App</span></div>
+            </div>
+            <h3 class="project-title">OpportunityHub</h3>
+            <p class="project-desc">Student opportunity discovery platform organizing internships, scholarships, hackathons, workshops, and competitions.</p>
+            <div class="tag-row"><span>Next.js</span><span>React</span><span>Tailwind CSS</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="1">View Details</button>
+              <a href="https://opportunityhub-three.vercel.app/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="OpportunityHub Live Demo" title="Live Demo">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/Mashfi19/OpportunityHub" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="OpportunityHub on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-thumb">
+              <img src="assets/projects/propmanage.webp" alt="PropManage landlord dashboard preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <div class="project-cats"><span>Full Stack</span><span>Web</span></div>
+            </div>
+            <h3 class="project-title">PropManage</h3>
+            <p class="project-desc">Property management web app featuring listings, booking requests, maintenance tracking, and tenant, landlord, and admin portals.</p>
+            <div class="tag-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="2">View Details</button>
+              <a href="https://github.com/Mashfi19/PropManage" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="PropManage on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-thumb">
+              <img src="assets/projects/chargemate.webp" alt="ChargeMate EV platform preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <div class="project-cats"><span>Web App</span><span>UI/UX</span></div>
+            </div>
+            <h3 class="project-title">ChargeMate</h3>
+            <p class="project-desc">EV charging platform showcasing interactive station mapping, smart charging scheduler, vehicle garage, and telemetry dashboard.</p>
+            <div class="tag-row"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="3">View Details</button>
+              <a href="https://mashfi19.github.io/ChargeMate/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="ChargeMate Live Demo" title="Live Demo">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/Mashfi19/ChargeMate" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="ChargeMate on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="desktop">
+            <div class="project-thumb">
+              <img src="assets/projects/home-rental.webp" alt="Home Rental Management System UI preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">05</span>
+              <div class="project-cats"><span>Desktop</span><span>OOP II</span></div>
+            </div>
+            <h3 class="project-title">Home Rental Management</h3>
+            <p class="project-desc">AIUB OOP II desktop system uniting landlords, tenants, managers, and admins for property bookings, payments, and maintenance.</p>
+            <div class="tag-row"><span>C#</span><span>WinForms</span><span>SQL Server</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="4">View Details</button>
+              <a href="https://github.com/Mashfi19/Home-Rental-Management-System" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Home Rental Management System on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="desktop">
+            <div class="project-thumb">
+              <img src="assets/projects/tripvisor.webp" alt="TripVisor desktop application preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">06</span>
+              <div class="project-cats"><span>Desktop</span></div>
+            </div>
+            <h3 class="project-title">TripVisor</h3>
+            <p class="project-desc">Travel Agency Management System built with C# Windows Forms, MetroModernUI, and SQL Server for packages, hotels, and bookings.</p>
+            <div class="tag-row"><span>C#</span><span>WinForms</span><span>SQL Server</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="5">View Details</button>
+              <a href="https://github.com/Mashfi19/TripVisor" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="TripVisor on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="systems">
+            <div class="project-thumb">
+              <img src="assets/projects/coxs-bazar-tour.webp" alt="Jashore to Cox's Bazar Tour 2D OpenGL animation preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">07</span>
+              <div class="project-cats"><span>C++</span><span>Graphics</span></div>
+            </div>
+            <h3 class="project-title">Jashore to Cox's Bazar Tour</h3>
+            <p class="project-desc">2D Computer Graphics simulation in C++ and OpenGL/GLUT featuring three animated scenes, train motion, and looping audio.</p>
+            <div class="tag-row"><span>C++</span><span>OpenGL</span><span>GLUT</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="6">View Details</button>
+              <a href="https://github.com/Mashfi19/Jashore-to-Coxs-Bazar-Tour" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Jashore to Cox's Bazar Tour on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-cat="web">
+            <div class="project-thumb">
+              <img src="assets/projects/portfolio.webp" alt="Personal Portfolio Mashfi.Tech preview" width="640" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-top">
+              <span class="project-num">08</span>
+              <div class="project-cats"><span>Web App</span><span>Portfolio</span></div>
+            </div>
+            <h3 class="project-title">Personal Portfolio (Mashfi.Tech)</h3>
+            <p class="project-desc">Personal developer portfolio website showcasing verified projects, GitHub activity integration, and responsive dark and light themes.</p>
+            <div class="tag-row"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            <div class="project-actions">
+              <button class="btn btn-outline btn-sm btn-project-detail" type="button" data-project-idx="7">View Details</button>
+              <a href="https://mashfi19.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Portfolio Live Demo" title="Live Demo">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/Mashfi19/Portfolio" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Portfolio on GitHub" title="GitHub">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CONTACT</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-sub">Have a project, internship, or collaboration in mind? Let's connect.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to opportunities</span>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-card">
+                <a href="mailto:mashfiamio@gmail.com" class="contact-card-link">
+                  <span class="cc-icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <span>
+                    <small class="cc-label">Email</small>
+                    <strong class="cc-val">mashfiamio@gmail.com</strong>
+                  </span>
+                </a>
+                <button class="copy-btn" type="button" data-copy="mashfiamio@gmail.com" aria-label="Copy email address" title="Copy email">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                </button>
+              </div>
+
+              <a href="https://wa.me/8801785658189" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-solo">
+                <span class="cc-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span>
+                  <small class="cc-label">WhatsApp</small>
+                  <strong class="cc-val">+880 1785 658189</strong>
+                </span>
+              </a>
+
+              <a href="https://github.com/Mashfi19" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-solo">
+                <span class="cc-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                </span>
+                <span>
+                  <small class="cc-label">GitHub</small>
+                  <strong class="cc-val">github.com/Mashfi19</strong>
+                </span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/mashfi-rahman/" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-solo">
+                <span class="cc-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                </span>
+                <span>
+                  <small class="cc-label">LinkedIn</small>
+                  <strong class="cc-val">linkedin.com/in/mashfi-rahman</strong>
+                </span>
+              </a>
+
+              <a href="https://www.facebook.com/mashfirahman.amio" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-solo">
+                <span class="cc-icon" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02Z"/></svg>
+                </span>
+                <span>
+                  <small class="cc-label">Facebook</small>
+                  <strong class="cc-val">Mashfi Rahman Amio</strong>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="formName">Your Name</label>
+                  <input type="text" class="form-input" placeholder="John Doe" required id="formName" autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="formEmail">Your Email</label>
+                  <input type="email" class="form-input" placeholder="john@example.com" required id="formEmail" autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="formSubject">Subject</label>
+                <input type="text" class="form-input" placeholder="Project Collaboration" required id="formSubject" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="formMessage">Message</label>
+                <textarea class="form-input form-textarea" placeholder="Tell me about your project or opportunity..." required id="formMessage" rows="5"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="formSubmit">
+                  <span>Send via Email App</span>
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+                <button type="button" class="btn btn-secondary" id="copyDraftBtn">Copy Message</button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-identity">
+            <picture class="footer-avatar-wrap">
+              <source srcset="avatar.webp" type="image/webp" />
+              <img src="avatar.jpg" alt="Mashfi Rahman" class="footer-avatar" width="32" height="32" loading="lazy" decoding="async" />
+            </picture>
+            <strong class="footer-name">Mashfi Rahman</strong>
+          </div>
+          <p class="footer-desc">
+            Data Scientist &amp; Data Analyst · Full-Stack Developer · CSE Student at AIUB.
+          </p>
+          <div class="footer-location">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Dhaka, Bangladesh</span>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <h3 class="footer-heading">NAVIGATION</h3>
+          <ul class="footer-nav-grid">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#github">GitHub</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-connect">
+          <h3 class="footer-heading">CONNECT</h3>
+          <div class="footer-social">
+            <a href="https://github.com/Mashfi19" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="GitHub" title="GitHub">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/mashfi-rahman/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn" title="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+            <a href="mailto:mashfiamio@gmail.com" class="footer-social-btn" aria-label="Email" title="Email">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+            <a href="https://wa.me/8801785658189" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="WhatsApp" title="WhatsApp">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Mashfi.Tech · All rights reserved</p>
+        <p>Built by Mashfi Rahman</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast & Back to Top -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+</body>
+</html>
